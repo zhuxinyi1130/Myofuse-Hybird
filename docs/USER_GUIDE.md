@@ -9,8 +9,7 @@ stops the local server.
 ## Running a new CZI analysis
 
 1. Drag one CZI file into the upload area or select it with **Choose file**.
-2. Confirm that the fixed method is labelled **Actin-structure — Manuscript
-   method**.
+2. Confirm that the **Actin-structure** method card displays **Version 1.0.0**.
 3. For a nine-field acquisition, select **All separate fields (P1–P9)**.
 4. Leave channel overrides blank when the CZI metadata clearly identifies
    DAPI, AF488 Actin, and AF647 MF20. Otherwise enter zero-based indices.

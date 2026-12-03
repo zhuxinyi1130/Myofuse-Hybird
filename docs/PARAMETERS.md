@@ -1,6 +1,6 @@
 # Frozen Actin-structure parameters
 
-These values define the automatic method used by the manuscript release. Image
+These values define the automatic Actin-structure method in Version 1.0.0. Image
 channels are robustly rescaled to 8 bit before the structural thresholds are
 applied. Thresholds therefore refer to the normalized 0–255 range, not raw CZI
 intensity units.
@@ -52,6 +52,5 @@ intensity units.
 | Maximum processed mask fraction QC limit | 0.80 |
 | Maximum raw mask fraction QC limit | 0.50 |
 
-The browser always activates the Actin-structure flag and does not expose the
-later learned classifier or Structure v2 as selectable manuscript methods.
+The Version 1.0.0 browser interface runs Actin-structure as its sole analysis method.
 

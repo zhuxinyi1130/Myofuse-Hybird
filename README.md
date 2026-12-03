@@ -1,7 +1,6 @@
-# MyoFuse-Hybrid: Actin-structure manuscript release
+# MyoFuse-Hybrid Version 1.0.0
 
-This repository contains the frozen **Actin-structure** version of
-MyoFuse-Hybrid used for manuscript analysis. It performs automatic fusion-index
+MyoFuse-Hybrid Version 1.0.0 uses **Actin-structure** for automatic fusion-index
 (FI) analysis from multichannel skeletal-muscle fluorescence images and
 provides a local browser interface for manual quality control.
 
@@ -9,8 +8,7 @@ This release deliberately excludes the later learned classifier, historical
 source snapshots, experimental results, and the separate mononucleated-MyHC
 tool. The shared analysis engine retains dormant comparison functions for
 provenance, but the browser interface exposes and runs only the fixed
-Actin-structure manuscript method. Structure v2 and the learned classifier are
-not activated by the manuscript interface.
+Actin-structure method. The interface in Version 1.0.0 runs Actin-structure only.
 
 ## What the workflow does
 
@@ -40,9 +38,9 @@ Well FI (%) = (corrected Image 1 FI + corrected Image 2 FI) / 2
 
 ## Status and scope
 
-- Release: `v1.0.0-manuscript`
+- Version: `1.0.0`
 - Frozen: 17 November 2026
-- Manuscript method: **Actin-structure**
+- Analysis method: **Actin-structure**
 - Tested platform: Apple Silicon Mac, macOS 14.6.1, Python 3.9.6
 - Input used in the study: multichannel CZI files
 - This is research software and is not a clinical or diagnostic device.
@@ -100,7 +98,7 @@ only the viewer and never changes the analysis pixels.
 
 ## Command-line use
 
-Run all separate CZI fields with the manuscript settings:
+Run all separate CZI fields with the Version 1.0.0 Actin-structure settings:
 
 ```bash
 ./run_hybrid_pipeline.sh \
@@ -124,7 +122,7 @@ automatically and is the recommended entry point.
 | `run_myofuse.py` | Nuclear segmentation and initial MyoFuse classification |
 | `run_hybrid_fusion.py` | MF20/Actin candidate regions and Actin-structure graph |
 | `run_hybrid_pipeline.sh` | Runs the two analysis stages for one or all fields |
-| `manual_review_web.py` | Browser interface and fixed manuscript workflow |
+| `manual_review_web.py` | Browser interface and fixed Actin-structure workflow |
 | `manual_review_app.py` | Review state, corrections, and export logic |
 | `czi_tiles.py` | CZI scene and channel access |
 | `list_czi_scenes.py` | Lists separately acquired CZI fields |
@@ -136,8 +134,8 @@ automatically and is the recommended entry point.
 
 ## Reproducibility
 
-Use the tagged release `v1.0.0-manuscript` and report the Git commit hash in the
-manuscript. The same automatic parameters must be used for every experimental
+Report MyoFuse-Hybrid Version 1.0.0 and the exact Git commit hash used for
+analysis. The same automatic parameters must be used for every experimental
 group. Parameter changes create a different analysis method and should be
 validated independently.
 

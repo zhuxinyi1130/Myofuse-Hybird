@@ -55,7 +55,7 @@ details{margin-top:14px;border:1px solid var(--line);border-radius:8px;padding:9
 </head>
 <body><div class="app">
 <aside class="side">
-  <h1>🔬 MyoFuse Hybrid</h1><div class="sub">Actin-structure manuscript method · local manual quality control</div>
+  <h1>🔬 MyoFuse Hybrid</h1><div class="sub">Actin-structure · local manual quality control</div>
   <section id="loader" class="hidden">
     <div class="loader-intro"><h2>New analysis</h2><div class="hint">CZI image → automatic FI → manual review</div></div>
     <div class="step">
@@ -69,7 +69,7 @@ details{margin-top:14px;border:1px solid var(--line);border-radius:8px;padding:9
     <div class="step">
       <div class="step-title"><span class="step-number">2</span><span>Choose the analysis method</span></div>
       <div class="method-grid">
-        <div class="method-card"><span><span class="method-title">Actin-structure <em class="badge">Manuscript method</em></span><span class="method-copy">MyoFuse nucleus calls are refined using direction-compatible, signal-continuous Actin and MF20 paths between nearby nuclei. This fixed workflow is the method used for the manuscript release.</span></span></div>
+        <div class="method-card"><span><span class="method-title">Actin-structure <em class="badge">Version 1.0.0</em></span><span class="method-copy">MyoFuse nucleus calls are refined using direction-compatible, signal-continuous Actin and MF20 paths between nearby nuclei.</span></span></div>
       </div>
     </div>
     <div class="step">
@@ -850,7 +850,7 @@ def api_upload():
             output.mkdir(parents=True, exist_ok=False)
             analysis_mode = (request.form.get("analysis_mode") or "actin_structure").strip()
             if analysis_mode != "actin_structure":
-                raise ValueError("This manuscript release supports Actin-structure analysis only.")
+                raise ValueError("Version 1.0.0 supports Actin-structure analysis only.")
             command = [
                 str(Path(__file__).resolve().parent / "run_hybrid_pipeline.sh"),
                 str(czis[0]), str(output), scene,
@@ -865,7 +865,7 @@ def api_upload():
             ]
             notes = [note for note in [scene_note, *channel_notes] if note]
             notes.append(
-                "Actin-structure manuscript method: aligned continuous Actin and MF20 "
+                "Actin-structure Version 1.0.0: aligned continuous Actin and MF20 "
                 "connect nearby nuclei. Hybrid-only nuclei below MyoFuse probability "
                 f"{ACTIN_STRUCTURE_PROBABILITY_GUARD:.3f} are treated as Out. "
                 "Low-MyoFuse images use stricter anchors and send low-support nuclei "

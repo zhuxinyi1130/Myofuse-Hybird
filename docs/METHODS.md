@@ -3,7 +3,7 @@
 ## Semi-automated fusion index analysis
 
 Fusion index (FI) was quantified using MyoFuse-Hybrid
-(`v1.0.0-manuscript`), a custom Python-based image-analysis workflow combining
+(version 1.0.0), a custom Python-based image-analysis workflow combining
 the previously published MyoFuse models with independently implemented MyHC-
 and actin-based structural classification. Multichannel CZI images containing
 DAPI, AF488-phalloidin, and AF647-MF20 signals were used to identify nuclei,
@@ -43,7 +43,7 @@ automatic analysis parameters were applied across all experimental groups.
 
 Before submission, replace or add the following information in the manuscript:
 
-- GitHub release URL and Git commit hash.
+- GitHub URL and Git commit hash for the version used.
 - Permanent Zenodo DOI, if available.
 - MyoFuse and Cellpose citations.
 - Whether the analyst was blinded to treatment condition, but only if this was

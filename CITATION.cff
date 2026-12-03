@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "Please cite this software release, the research article reporting the analysis when available, and the original MyoFuse publication."
-title: "MyoFuse-Hybrid: Actin-structure manuscript release"
+title: "MyoFuse-Hybrid"
 type: software
 authors:
   - family-names: "Zhu"
     given-names: "Xinyi"
-version: "1.0.0-manuscript"
+version: "1.0.0"
 date-released: 2026-11-17
 license: MIT
 keywords:
