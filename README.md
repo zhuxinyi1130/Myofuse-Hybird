@@ -128,7 +128,6 @@ automatically and is the recommended entry point.
 | `list_czi_scenes.py` | Lists separately acquired CZI fields |
 | `models.zip` | Archive containing the required MyoFuse models; extract it in the repository root before first use |
 | `CHECKSUMS.sha256` | Integrity checks for bundled model files |
-| `docs/METHODS.md` | Paper-ready method description |
 | `docs/PARAMETERS.md` | Frozen numerical parameters |
 | `docs/USER_GUIDE.md` | Review and export instructions |
 
